@@ -1,0 +1,23 @@
+<svg height="48" width="48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="2.5" y2="45.5">
+    <stop offset="0" stop-color="#b366ff"/>
+    <stop offset="1" stop-color="#6a1bd1"/>
+  </linearGradient>
+  <linearGradient id="yellow" gradientUnits="userSpaceOnUse" x1="18" x2="24" y1="14" y2="36">
+    <stop offset="0" stop-color="#ffe066"/>
+    <stop offset="1" stop-color="#ffb703"/>
+  </linearGradient>
+  <linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="17" y2="36">
+    <stop offset="0" stop-color="#ffb347"/>
+    <stop offset="1" stop-color="#ff6a00"/>
+  </linearGradient>
+  <linearGradient id="pink" gradientUnits="userSpaceOnUse" x1="28" x2="26" y1="12" y2="36">
+    <stop offset="0" stop-color="#ff6b8b"/>
+    <stop offset="1" stop-color="#ff2e63"/>
+  </linearGradient>
+  <circle cx="24" cy="25" r="21.5" fill="#000" fill-opacity=".25"/>
+  <circle cx="24" cy="24" r="21.5" fill="url(#bg)"/>
+  <path d="M25 12c4 4 8 8 6 15-1.2 3.2-4 5.6-7 6.4 2-4 2-8-1-13-1.3-2.2-1-5 2-8.4z" fill="url(#pink)"/>
+  <path d="M23 13c-5 4-8 9-6 15 1 3 4 5.4 7 6.2-2-4-1.6-8 1-13 .9-2 0-5-2-8.2z" fill="url(#yellow)"/>
+  <path d="M24 17c3 3 5 6 4 10-.7 3-2.6 5.4-4 6.4-2-1.8-3.6-4.4-3.4-8 .2-3 1.8-5.6 3.4-8.4z" fill="url(#orange)"/>
+</svg>

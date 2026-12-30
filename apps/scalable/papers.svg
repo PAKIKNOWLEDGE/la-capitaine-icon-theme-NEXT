@@ -1,0 +1,33 @@
+<svg height="48" width="48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="12" x2="36" y1="8" y2="40">
+    <stop offset="0" stop-color="#7db5ff"/>
+    <stop offset="1" stop-color="#3f6fe0"/>
+  </linearGradient>
+  <linearGradient id="purple" gradientUnits="userSpaceOnUse" x1="12" x2="36" y1="8" y2="40">
+    <stop offset="0" stop-color="#b09bff"/>
+    <stop offset="1" stop-color="#6d3fd8"/>
+  </linearGradient>
+  <linearGradient id="page" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="5" y2="43">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#e8eef5"/>
+  </linearGradient>
+  <linearGradient id="red" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="5" y2="22">
+    <stop offset="0" stop-color="#ff7562"/>
+    <stop offset="1" stop-color="#e2332f"/>
+  </linearGradient>
+  <rect x="8" y="8" width="28" height="34" rx="2" fill="url(#blue)" transform="rotate(9 24 24)"/>
+  <rect x="10" y="7" width="28" height="35" rx="2" fill="url(#purple)" transform="rotate(-8 24 24)"/>
+  <g transform="rotate(-2 24 24)">
+    <rect x="10.5" y="6.5" width="28" height="38" rx="2" fill="#000" fill-opacity=".22"/>
+    <rect x="10" y="5" width="28" height="38" rx="2" fill="url(#page)"/>
+    <path d="M12 5h19l7 7v6H10V7a2 2 0 0 1 2-2z" fill="url(#red)"/>
+    <path d="M31 5l7 7h-5a2 2 0 0 1-2-2z" fill="#ffd7d3"/>
+    <rect x="14" y="9" width="13" height="2" rx="1" fill="#fff" opacity=".92"/>
+    <rect x="14" y="13.5" width="9" height="2" rx="1" fill="#fff" opacity=".75"/>
+    <g fill="none" stroke="#2a2b33" stroke-width="1.8">
+      <circle cx="18.5" cy="29.5" r="4.2"/>
+      <circle cx="29.5" cy="29.5" r="4.2"/>
+      <path d="M22.7 29.5h2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

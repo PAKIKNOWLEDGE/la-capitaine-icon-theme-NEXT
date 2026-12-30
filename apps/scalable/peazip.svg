@@ -1,0 +1,20 @@
+<svg height="48" width="48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="45.5" y2="1.5">
+    <stop offset="0" stop-color="#2fb34a"/>
+    <stop offset="1" stop-color="#9be86b"/>
+  </linearGradient>
+  <rect x="4" y="2.5" width="40" height="44" rx="2.2" fill="#000" fill-opacity=".6"/>
+  <rect x="4" y="1.5" width="40" height="44" rx="2.2" fill="url(#a)"/>
+  <g fill="#fff" opacity=".93">
+    <rect x="21.65" y="2.72" width="4.4" height="2.2" rx=".98"/>
+    <rect x="21.65" y="5.9" width="4.4" height="2.2" rx=".98"/>
+    <rect x="21.62" y="9.04" width="4.4" height="2.2" rx=".98"/>
+    <rect x="21.67" y="12.31" width="4.4" height="2.2" rx=".98"/>
+    <rect x="21.67" y="15.52" width="4.4" height="2.2" rx=".98"/>
+    <rect x="21.67" y="18.81" width="4.4" height="2.2" rx=".98"/>
+  </g>
+  <path d="M25.48 24.22v-1.39c0-.39-.31-.7-.7-.7h-1.93c-.39 0-.7.31-.7.7v1.39l-1.08 3.18c-.3.88-.16 1.87.39 2.63.54.76 1.42 1.22 2.36 1.22.93 0 1.81-.46 2.36-1.22.54-.76.68-1.75.38-2.63zm-.45 4.99c-.56.79-1.87.79-2.43 0-.28-.39-.35-.9-.2-1.36l.36-1.07h2.11l.36 1.07c.15.46.08.97-.2 1.36z" fill="#f0f5f1"/>
+  <path d="M31 40.5c3.5-1 7.5-3.4 10-6.8.8 4.2-2.6 8.4-6.8 9.2-1.7.3-2.9-.6-3.2-2.4z" fill="#e8ffd0" opacity=".95"/>
+  <circle cx="35.6" cy="36.9" r="2.2" fill="#6fd657"/>
+  <circle cx="32.3" cy="39.6" r="1.7" fill="#6fd657"/>
+</svg>

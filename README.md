@@ -41,6 +41,26 @@ sudo apt install la-capitaine-icon-theme
 ```
 -->
 
+### Fork maintenance note
+This fork is maintained for personal daily use. Upstream has not been updated
+for several years, so only the following missing application icons were added;
+no broader refresh of the existing icon set is claimed:
+
+- WezTerm (`wezterm.svg` / `org.wezfurlong.wezterm.svg`)
+- Zed (`zed.svg` / `dev.zed.Zed.svg`)
+- Alacritty (`Alacritty.svg`)
+- FlClash (`flclash.svg`)
+- PeaZip (`peazip.svg`)
+- GNOME Papers (`papers.svg` / `org.gnome.Papers.svg`)
+- Flameshot (`flameshot.svg` / `org.flameshot.Flameshot.svg`)
+- fcitx5 (`fcitx5.svg` / `org.fcitx.Fcitx5.svg`)
+- fcitx5-configtool (`fcitx5-configtool.svg` / `fcitx.svg` / `org.fcitx.fcitx5-config-qt.svg`)
+- greenclip (`greenclip.svg`)
+- nitrogen (`nitrogen.svg`)
+
+All other icons are inherited from upstream as-is. The `review/` directory is
+local scratch space for reviewing new icons and is ignored by git.
+
 ### Configuration
 La Capitaine comes with a configuration script which attempts to
 determine your distribution and desktop environment. Using this
