@@ -5,17 +5,20 @@ iterations of macOS and Google's Material Design through the use of
 visually pleasing gradients, shadowing, and simple icon geometry.
 
 Every image in this theme is a _scalable vector graphic_ so it will look
-great at any size, on any screen. In my spare time, I work on adding new
-icons, updating old ones, and making this theme more complete. Since
-this theme is updated often, you should clone this git repository and
-pull regularly to make sure you're always up-to-date:
+great at any size, on any screen. This fork adds a small set of missing
+application icons (see below). To get those additions, clone this fork
+instead of upstream and pull regularly:
 
 ```
 cd ~/.icons
-git clone https://github.com/keeferrourke/la-capitaine-icon-theme.git
+git clone https://github.com/PAKIKNOWLEDGE/la-capitaine-icon-theme-NEXT.git
 ```
 
-Alternatively, there are
+The AUR and distribution packages below are built from upstream and do
+not include this fork's added icons; install from the clone above for
+this fork.
+
+Alternatively, there are upstream
 [AUR PKGBUILDs](https://aur.archlinux.org/packages/?K=la-capitaine-icon-theme)
 available, so if you're on Arch Linux, simply run:
 
