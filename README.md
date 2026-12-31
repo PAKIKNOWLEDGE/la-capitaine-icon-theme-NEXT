@@ -25,8 +25,19 @@ This is a personal fork of [keeferrourke/la-capitaine-icon-theme](https://github
 | fcitx5-configtool | `fcitx5-configtool.svg` | `fcitx-config.svg`, `org.fcitx.fcitx5-config-qt.svg` |
 | greenclip | `greenclip.svg` | — |
 | nitrogen | `nitrogen.svg` | — |
+| Clash Verge / Clash Verge Rev | `clash-verge.svg` (official icon) | `clash-verge-rev.svg`, `io.github.clash-verge-rev.clash-verge-rev.svg` |
+| GNOME Console | `org.gnome.Console.svg` | `kgx.svg` |
+| btop++ | `btop.svg` | `btop++.svg` |
+| GNOME Text Editor | `org.gnome.TextEditor.svg` | `gnome-text-editor.svg` |
+| GNOME Loupe | `org.gnome.Loupe.svg` | `loupe.svg` |
+| GNOME Showtime | `org.gnome.Showtime.svg` | `showtime.svg` |
+| GNOME Decibels | `org.gnome.Decibels.svg` | `decibels.svg` |
+| GNOME Snapshot | `org.gnome.Snapshot.svg` | `snapshot.svg` |
+| GNOME Tour | `org.gnome.Tour.svg` | `gnome-tour.svg` |
 
-All files live in `apps/scalable/`. Aliases are symlinks to the main file, using application desktop-entry icon names. All other icons are inherited from upstream unchanged.
+All files live in `apps/scalable/`. Aliases are symlinks to the main file, using application desktop-entry icon names.
+
+In addition to new artwork, a small set of desktop-entry alias symlinks was added so newer GNOME and Xfce apps resolve to existing icons: `org.xfce.thunar`, `org.xfce.ristretto`, `org.xfce.terminal`, `xfce4-terminal`, `org.gnome.Videos`, `gucharmap`, `gnome-tweaks`, `org.gnome.Connections`. All other icons are inherited from upstream unchanged.
 
 ## Installation
 
@@ -66,9 +77,9 @@ New icons are drawn in a local `review/` directory before being moved into `apps
 
 La Capitaine is originally by Keefer Rourke and contributors, based in large part on Numix Circle and El General GNOME (Antu).
 
-- Artwork (including SVG icons) is licensed under **GPL-3.0-or-later**. The new icons added by this fork follow that same artwork license.
+- Artwork (including SVG icons) is licensed under **GPL-3.0-or-later**. The new original icons drawn for this fork follow that same artwork license. `clash-verge.svg` is the official icon from `clash-verge-rev` (GPL-3.0-only), which is GPL-compatible.
 - Configuration scripts and other non-artwork files are licensed under the **MIT** license.
 
 See `LICENSE` and `COPYING` for the full terms and `Credits.md` for upstream contributors.
 
-Application names and logos referenced by icons (WezTerm, Zed, Alacritty, FlClash, PeaZip, GNOME Papers, Flameshot, fcitx5, etc.) belong to their respective owners and are used only to identify those applications. Ferris-inspired artwork draws on Rust's CC0 Ferris mascot.
+Application names and logos referenced by icons (WezTerm, Zed, Alacritty, FlClash, Clash Verge, PeaZip, GNOME Papers, Flameshot, fcitx5, etc.) belong to their respective owners and are used only to identify those applications. Ferris-inspired artwork draws on Rust's CC0 Ferris mascot.

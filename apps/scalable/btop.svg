@@ -1,0 +1,27 @@
+<svg height="48" width="48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <linearGradient id="win" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="7.4" y2="40.6">
+    <stop offset="0" stop-color="#2a2c2f"/>
+    <stop offset="1" stop-color="#424649"/>
+  </linearGradient>
+  <linearGradient id="bar" gradientUnits="userSpaceOnUse" x1="24" x2="24" y1="15" y2="33">
+    <stop offset="0" stop-color="#8cf59b"/>
+    <stop offset="1" stop-color="#22c55e"/>
+  </linearGradient>
+  <rect x="2" y="8.4" width="44" height="33.2" rx="1.56" fill="#000" fill-opacity=".6"/>
+  <rect x="2" y="7.4" width="44" height="33.2" rx="1.56" fill="url(#win)"/>
+  <g fill="#fff">
+    <circle cx="7.3" cy="10.5" r="1.2"/>
+    <circle cx="11.3" cy="10.5" r="1.2"/>
+    <circle cx="15.3" cy="10.5" r="1.2"/>
+  </g>
+  <g fill="url(#bar)">
+    <rect x="9" y="19" width="3.4" height="14" rx=".8"/>
+    <rect x="14.2" y="15" width="3.4" height="18" rx=".8"/>
+    <rect x="19.4" y="22" width="3.4" height="11" rx=".8"/>
+  </g>
+  <g fill="#ffb347">
+    <rect x="26.5" y="15" width="11" height="3.6" rx="1.2"/>
+    <rect x="26.5" y="21.5" width="11" height="3.6" rx="1.2"/>
+    <rect x="26.5" y="28" width="7.5" height="4" rx="1.2"/>
+  </g>
+</svg>
