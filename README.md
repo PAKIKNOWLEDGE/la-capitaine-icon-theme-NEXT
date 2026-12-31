@@ -21,8 +21,8 @@ This is a personal fork of [keeferrourke/la-capitaine-icon-theme](https://github
 | PeaZip | `peazip.svg` | — |
 | GNOME Papers | `papers.svg` | `org.gnome.Papers.svg` |
 | Flameshot | `flameshot.svg` | `org.flameshot.Flameshot.svg` |
-| fcitx5 | `fcitx5.svg` | `org.fcitx.Fcitx5.svg` |
-| fcitx5-configtool | `fcitx5-configtool.svg` | `fcitx.svg`, `org.fcitx.fcitx5-config-qt.svg` |
+| fcitx5 | `fcitx5.svg` | `fcitx.svg`, `org.fcitx.Fcitx5.svg` |
+| fcitx5-configtool | `fcitx5-configtool.svg` | `fcitx-config.svg`, `org.fcitx.fcitx5-config-qt.svg` |
 | greenclip | `greenclip.svg` | — |
 | nitrogen | `nitrogen.svg` | — |
 
