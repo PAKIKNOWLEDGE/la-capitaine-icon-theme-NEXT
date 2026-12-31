@@ -1,10 +1,14 @@
-# La Capitaine (PAKIKNOWLEDGE fork)
+# La Capitaine NEXT
 
 An icon theme inspired by macOS and Material Design, using gradients, shadows and simple geometry. All icons are SVGs.
 
 This is a personal fork of [keeferrourke/la-capitaine-icon-theme](https://github.com/keeferrourke/la-capitaine-icon-theme). Upstream has been inactive for years, so this fork only adds missing icons for its maintainer's daily apps and keeps the rest of the theme as-is.
 
-![La Capitaine preview](.product/preview.png)
+## Preview
+
+![New icons in La Capitaine NEXT](.product/new-icons.png)
+
+![La Capitaine preview](https://raw.githubusercontent.com/PAKIKNOWLEDGE/la-capitaine-icon-theme-NEXT/master/.product/preview.png)
 
 ## Added icons in this fork
 
@@ -33,7 +37,7 @@ mkdir -p ~/.local/share/icons
 git clone https://github.com/PAKIKNOWLEDGE/la-capitaine-icon-theme-NEXT.git ~/.local/share/icons/la-capitaine-icon-theme-NEXT
 ```
 
-(`~/.icons` also works as the install directory.) On NixOS, symlinking the clone into `~/.local/share/icons/` works without rebuilding a Nix package.
+(`~/.icons` also works as the install directory.) On NixOS, cloning into `~/.local/share/icons/` works directly, or symlink the clone there from a writable directory.
 
 To update:
 
@@ -41,9 +45,7 @@ To update:
 git -C ~/.local/share/icons/la-capitaine-icon-theme-NEXT pull
 ```
 
-The theme name in `index.theme` is still **La Capitaine**, so select "La Capitaine" in your desktop's appearance settings.
-
-On NixOS, keep this clone outside `/nix/store` (for example under `~/.local/share/icons/`) if you plan to run `./configure`, because `configure` creates and updates symlinks inside the theme directory and cannot write to a read-only store path.
+The theme's display name in `index.theme` is **La Capitaine NEXT**, so it appears separately from upstream **La Capitaine** in desktop appearance settings and can be selected alongside it without name collisions.
 
 ### Dark variants and desktop integration
 
@@ -53,6 +55,8 @@ The theme ships one set of icons. To switch folder/action/emblem/panel colors fo
 cd ~/.local/share/icons/la-capitaine-icon-theme-NEXT
 ./configure
 ```
+
+Note for NixOS: `configure` replaces symlinks inside the theme directory itself, so it must run in a writable clone (such as `~/.local/share/icons/...`), not inside a read-only `/nix/store` path.
 
 ## Reviewing new icons locally
 
